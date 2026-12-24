@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0457-circular-array-loop) |
 | [0658-find-k-closest-elements](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
+| [0763-partition-labels](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0763-partition-labels) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0649-dota2-senate](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0763-partition-labels) |
 | [0781-rabbits-in-forest](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0781-rabbits-in-forest) |
 | [0860-lemonade-change](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 ## Sorting
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0179-largest-number) |
 | [0649-dota2-senate](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0763-partition-labels) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0457-circular-array-loop](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0457-circular-array-loop) |
 | [0496-next-greater-element-i](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
+| [0763-partition-labels](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0763-partition-labels) |
 | [0781-rabbits-in-forest](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/0781-rabbits-in-forest) |
 | [1331-rank-transform-of-an-array](https://github.com/DattasriReddy/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
 ## Binary Search
